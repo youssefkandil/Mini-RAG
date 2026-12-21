@@ -1,6 +1,4 @@
 from fastapi import FastAPI  # pyright: ignore[reportMissingImports] routes
-from dotenv import load_dotenv
-load_dotenv(".env")
 from src.routes import base
 
 app = FastAPI()
